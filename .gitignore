@@ -1,0 +1,28 @@
+# node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# metro / rn
+.metro-health-check*
+*.jsbundle
+
+# iOS
+ios/Pods/
+ios/build/
+ios/*.xcworkspace/xcuserdata/
+ios/DerivedData/
+*.xcuserstate
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+*.keystore
+!debug.keystore
+
+# misc
+.DS_Store
+.env
+*.log
